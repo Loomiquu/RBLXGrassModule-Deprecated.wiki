@@ -20,7 +20,6 @@ Directly changing them from the module (This is not recommended)
 You can edit the values within a script  
 ![image](https://user-images.githubusercontent.com/107811831/179381407-3a16ff39-237b-4807-ac76-0823e6997ba3.png)
 
-
 ***
 Here is the list of Attributes (As of RBlXGrassModule v1)  
 
@@ -42,4 +41,5 @@ Also the concurrent script gets yielded until the grass is done spawning **(More
 Pauses the creation of new grass and deloads old grass if its out of range, once all the grass is gone it allows you to run another Initiate() function   
 
 ### 3.ForceCleanup()  
-Removes all the grass instantly no matter the range, also allows Initiate() to be run again
+Removes all the grass instantly no matter the range, also allows Initiate() to be run again  
+
