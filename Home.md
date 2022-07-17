@@ -24,6 +24,6 @@ You can edit the values within a script
 ***
 Here is the list of Attributes (As of RBlXGrassModule v1)  
 
-![image](https://user-images.githubusercontent.com/107811831/179381236-96a68dbd-c1d7-4190-9023-105583d1720d.png) 
+![image](https://user-images.githubusercontent.com/107811831/179381236-96a68dbd-c1d7-4190-9023-105583d1720d.png)  
 
-
+Link to Attribute Documentation -> https://github.com/Loomqiuu/RBLXGrassModule/wiki/Attributes-Information
