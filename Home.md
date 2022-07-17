@@ -32,12 +32,14 @@ Link to Attribute Documentation -> https://github.com/Loomqiuu/RBLXGrassModule/w
 ### How do you utilize RBLXGrassModule?  
 RBLXGrassModule has three main functions that you can call within your scripts  
 
-1. Initiate() 
+### 1. Initiate() 
 Begins the module with all the information you inputted before initiation, Keep in mind that you can only run one routine and any further attempts to call Initiate() will result in this error message  
 ![image](https://user-images.githubusercontent.com/107811831/179382429-5913ecf8-c638-4110-b301-ecd08abe3000.png)
   
 Also the concurrent script gets yielded until the grass is done spawning **(More Grass means a longer yielding times)**  
-2. Cleanup()
+
+### 2. Cleanup()
 Pauses the creation of new grass and deloads old grass if its out of range, once all the grass is gone it allows you to run another Initiate() function   
-3.ForceCleanup()  
+
+### 3.ForceCleanup()  
 Removes all the grass instantly no matter the range, also allows Initiate() to be run again
