@@ -27,3 +27,16 @@ Here is the list of Attributes (As of RBlXGrassModule v1)
 ![image](https://user-images.githubusercontent.com/107811831/179381236-96a68dbd-c1d7-4190-9023-105583d1720d.png)  
 
 Link to Attribute Documentation -> https://github.com/Loomqiuu/RBLXGrassModule/wiki/Attributes-Information
+
+***
+### How do you utilize RBLXGrassModule?  
+RBLXGrassModule has three main functions that you can call within your scripts  
+
+1. Initiate() 
+Begins the module with all the information you inputted before initiation, Keep in mind that you can only run one routine and any further attempts to call Initiate() will result in this error message  
+![image](https://user-images.githubusercontent.com/107811831/179382429-5913ecf8-c638-4110-b301-ecd08abe3000.png)
+  
+Also the concurrent script gets yielded until the grass is done spawning **(More Grass means a longer loading time)**
+2. Cleanup()
+
+3.ForceCleanup() 
